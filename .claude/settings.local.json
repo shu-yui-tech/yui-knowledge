@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -X POST http://localhost:4000/documents \\\\\n  -F \"title=テスト文書\" \\\\\n  -F \"file=@C:/yuisuke/yui-knowledge/README.md;type=application/pdf\")",
+      "Bash(curl -s http://localhost:4000/health)",
+      "Bash(curl -s http://localhost:4000/documents)",
+      "Bash(netstat -ano)",
+      "Bash(xargs -I{} taskkill /PID {} /F)",
+      "Bash(cd \"C:/yuisuke/yui-knowledge\" && pnpm --filter api dev)",
+      "Bash(netstat -ano | findstr \":4000\")",
+      "Bash(taskkill /PID 6120 /F)"
+    ]
+  }
+}

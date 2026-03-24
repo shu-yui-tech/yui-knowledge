@@ -15,7 +15,7 @@ export function DocumentTable({ items }: Props) {
         <tr>
           <th style={thStyle}>タイトル</th>
           <th style={thStyle}>ステータス</th>
-          <th style={thStyle}>ファイルパス</th>
+          <th style={thStyle}>ファイル名</th>
           <th style={thStyle}>作成日時</th>
         </tr>
       </thead>
@@ -24,7 +24,7 @@ export function DocumentTable({ items }: Props) {
           <tr key={doc.id}>
             <td style={tdStyle}>{doc.title}</td>
             <td style={tdStyle}>{doc.status}</td>
-            <td style={tdStyle}>{doc.file_path}</td>
+            <td style={tdStyle}>{doc.original_filename}</td>
             <td style={tdStyle}>
               {new Date(doc.created_at).toLocaleString("ja-JP")}
             </td>
